@@ -1,0 +1,3 @@
+npm init
+npm install dotenv express pg
+npm start
